@@ -487,7 +487,7 @@ function render(content) {
     <meta name="description" content="${esc(meta.description)}" />
     <title>${esc(meta.title)}</title>
     <link rel="icon" href="favicon.ico" sizes="32x32" />
-    <link rel="icon" type="image/svg+xml" href="tsc-favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="rc-favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -495,7 +495,7 @@ function render(content) {
   </head>
   <body>
     <div class="statusbar">
-      <a class="brand" href="/" aria-label="The Solid Chain"><img src="assets/tsc-logo.svg" alt="" width="56" height="56" /></a>
+      <a class="brand" href="/" aria-label="Roberto Cano"><img src="assets/rc-logo.svg" alt="" width="56" height="56" /></a>
       <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
       <span><b>${esc(statusbar.user)}</b>: ~</span>
       <span class="led">online</span>

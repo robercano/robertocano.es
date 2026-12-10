@@ -1,0 +1,8 @@
+<svg viewBox="0 0 120 120" width="480" height="480" xmlns="http://www.w3.org/2000/svg">
+  <!-- Roberto Cano favicon · RC monogram in amber on dark -->
+  <rect width="120" height="120" fill="#0d0a05" rx="14" />
+  <g fill="none" stroke="#F5A524" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 24 90 V 30 H 38 A 15 15 0 0 1 38 60 H 24 M 38 60 L 52 90" />
+    <path d="M 98 40 A 24 30 0 1 0 98 80" />
+  </g>
+</svg>

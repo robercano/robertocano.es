@@ -1,0 +1,7 @@
+<svg viewBox="0 0 120 120" width="480" height="480" xmlns="http://www.w3.org/2000/svg">
+  <!-- Roberto Cano monogram · RC · cream (#e4dac2) for dark backgrounds -->
+  <g fill="none" stroke="#e4dac2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 24 90 V 30 H 38 A 15 15 0 0 1 38 60 H 24 M 38 60 L 52 90" />
+    <path d="M 98 40 A 24 30 0 1 0 98 80" />
+  </g>
+</svg>

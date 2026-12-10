@@ -139,7 +139,8 @@
     { "name": "reCode", "url": "https://recode.thesolidchain.com", "status": "provisioning" },
     { "name": "reDeploy", "url": "https://redeploy.thesolidchain.com", "status": "provisioning" },
     { "name": "reDeFi", "url": "https://redefi.thesolidchain.com", "status": "provisioning" },
-    { "name": "NextGrace", "url": "https://nextgrace.app", "status": "live" }
+    { "name": "NextGrace", "url": "https://nextgrace.app", "status": "live" },
+    { "name": "Aventura", "url": "https://aventura.robertocano.es", "status": "provisioning" }
   ],
   "footer": {
     "year": 2026,
